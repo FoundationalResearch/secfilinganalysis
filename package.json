@@ -1,0 +1,18 @@
+{
+  "name": "@foundationalresearch/secfilinganalysis",
+  "version": "1.0.0",
+  "description": "SEC filing analysis skill — 10-K, 10-Q, and 8-K analysis with financial statement and risk factor methodology",
+  "keywords": ["ai-skill", "financial-analysis", "sec-filings", "10-K", "10-Q", "8-K", "annual-report", "edgar", "llm", "claude", "cursor", "codex"],
+  "author": "FoundationalResearch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FoundationalResearch/secfilinganalysis.git"
+  },
+  "homepage": "https://github.com/FoundationalResearch/secfilinganalysis#readme",
+  "bugs": {
+    "url": "https://github.com/FoundationalResearch/secfilinganalysis/issues"
+  },
+  "files": ["SKILL.md", "README.md", "LICENSE"],
+  "type": "module"
+}
