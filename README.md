@@ -5,6 +5,16 @@
 
 **Structured SEC filing analysis skill for LLM-powered agents -- 10-K, 10-Q, and 8-K analysis with financial statement, risk factor, and MD&A methodology.**
 
+## Install
+
+```bash
+npx skills add FoundationalResearch/skills@sec-filing-analysis
+```
+
+Works with **Claude Code, Cursor, GitHub Copilot, Codex, Gemini, Windsurf**, and [20+ other agents](https://skills.sh).
+
+> Part of the [FoundationalResearch Skills](https://github.com/FoundationalResearch/skills) collection — 14 professional financial analysis skills for AI agents.
+
 ---
 
 ## What is this?
@@ -229,7 +239,7 @@ gap remains minimal.
 
 ---
 
-## Installation
+## Also available on npm
 
 ```bash
 npm install @foundationalresearch/secfilinganalysis

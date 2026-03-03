@@ -1,9 +1,6 @@
 ---
 name: sec-filing-analysis
 description: Guide for analyzing SEC filings including 10-K, 10-Q, and 8-K reports with structured methodology
-metadata:
-  author: scrutari
-  version: "1.0"
 ---
 
 # SEC Filing Analysis
